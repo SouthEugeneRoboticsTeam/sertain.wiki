@@ -2,13 +2,13 @@ It is recommended by FIRST that you use Gradle to build your FRC projects, so th
 
 First, add this line to your dependencies block:
 
-```
+```groovy
 maven { url 'https://jitpack.io' }
 ```
 
 Then, add this line to your repositories block:
 
-```
+```groovy
 implementation 'com.github.Botful:org.botful:0.1.1'
 ```
 
